@@ -1,0 +1,13 @@
+[
+    {
+        "TestID" : 1,
+        "User" : "asd@gmail.com",
+        "Password" : "123456"
+    },
+    {
+        "TestID" : 2,
+        "User": "asd@gmail.com",
+        "Password" : "invalidpassword"
+    }
+]
+

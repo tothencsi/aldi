@@ -1,0 +1,4 @@
+{
+    "playwright.testExplorer.enabled": true,
+    "playwright.useLocalVersion": true
+}
